@@ -2,34 +2,35 @@
 This Wiki documents most (but not quite all! ^w^) of the unique behaviors of the blocks in Squashed.
 
 
-### Blocks
-Blaze Rod Blocks
+# Blocks
 
-Blaze Powder Blocks
+[[Blaze Powder Block]]
 
-Tropical Fish Blocks
-
-Menger Sponge
+[[Menger Sponge]]
  
-Fire Charge Block
+[[Fire Charge Block]]
 
-Magma Cream Block
+[[Magma Cream Block]]
 
-Gunpowder Block
+[[Gunpowder Block]]
 
-Packed TNT Block
+[[Packed TNT Block]]
 
-Pile of Bricks
+[[Pile of Bricks]]
 
-Pile of Eggs
+[[Pile of Eggs]]
 
-Pile of Bricks
+[[Sugar Block]]
 
-Pile of Eggs
+[[Experience Block]]
 
-Sugar Block
 
-Experience Block
+# [[Reversible Pillar Blocks]]
+
+[[Blaze Rod Block]]
+
+[[Tropical Fish Blocks]]
+
 
 
 
