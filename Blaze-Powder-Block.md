@@ -5,5 +5,5 @@
 ```md
 - Falls.
 - Shines with a brightness of 11.
-- Burns and spreads fire at a fast rate.
+- Burns, and spreads fire at a fast rate.
 ```
