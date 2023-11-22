@@ -22,7 +22,7 @@ This Wiki documents most (but not quite all! ^w^) of the unique behaviors of the
 
 [[Sugar Block]]
 
-[[Experience Block]]
+[[Coagulated Experience]]
 
 
 # [[Reversible Pillar Blocks]]
