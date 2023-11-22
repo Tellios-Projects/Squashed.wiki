@@ -24,6 +24,8 @@ This Wiki documents most (but not quite all! ^w^) of the unique behaviors of the
 
 [[Coagulated Experience]]
 
+[[Pile of Leaves]]
+
 
 # [[Reversible Pillar Blocks]]
 
