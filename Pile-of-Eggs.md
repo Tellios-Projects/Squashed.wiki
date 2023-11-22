@@ -3,5 +3,6 @@
 
 ```md
 - Falls.
-- Will break upon landing, and will spawn nine eggs worth of chickens.
+- Will break upon landing, and will spawn chickens with chances equivalent to nine thrown eggs. 
+- Can be placed using a dispenser.
 ```
