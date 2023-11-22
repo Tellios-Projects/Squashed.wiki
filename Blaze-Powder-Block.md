@@ -1,4 +1,7 @@
 # Blaze Powder Block
+<img src="https://github.com/Tellios-Projects/Squashed-Wiki-Resources/blob/main/images/Blaze%20Powder%20Block.JPEG" alt="drawing" width="300"/>
+
+
 - Falls
-- They shine with a luminance of 11.
-- If caught on fire, they will burn up and spread the fire at a very fast rate.
+- Shines with a brightness of 11
+- If caught on fire, they will spread the fire at a fast rate
