@@ -3,7 +3,7 @@
 
 ```md
 - Will Explode into nine individual primed TNTs that shoot out and upwards.
-- A dispenser will out the nine TNT like a shotgun.
+- A dispenser will shoot out the nine TNT like a shotgun.
 ```
 
 ---
