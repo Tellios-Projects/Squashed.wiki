@@ -16,6 +16,8 @@ This Wiki documents most (but not quite all! ^w^) of the unique behaviors of the
 
 [[Packed TNT Block]]
 
+[[Phantom Block]]
+
 [[Pile of Bricks]]
 
 [[Pile of Eggs]]
