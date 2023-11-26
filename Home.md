@@ -34,3 +34,7 @@ This Wiki documents most (but not quite all! ^w^) of the unique behaviors of the
 [[Blaze Rod Block]]
 
 [[Tropical Fish Blocks]]
+
+# Other Behaviors
+
+[[Dispenser Behaviors]]
